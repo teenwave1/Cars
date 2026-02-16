@@ -1,0 +1,44 @@
+*{
+box-sizing: border-box;
+}
+
+body {
+    background: yellow;
+}
+h1 {
+    background: green;
+    color: white;
+    text-align: center;
+}
+.box {
+    border: 10px solid red;
+   width: 700px;
+   height: 700px;
+    margin: 0 auto;
+    background:blue;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    align-content: space-around;
+    grid-column: 3;
+    grid-column: 4;
+    border-radius: 10px;
+
+}
+.item {
+    font-size: 50px;
+    background-image: url(https://ae01.alicdn.com/kf/S65a1307e34f5454ca7ae9244dc6b38d8s.jpg);
+    background-position: center;
+    background-size: cover;
+    border: 10px solid yellow;
+    display: flex;
+    justify-content: center;
+    width: 200px;
+    height: 200px;
+    color: aqua;
+}
+img {
+    width: 200px;
+    height: 200px;
+}

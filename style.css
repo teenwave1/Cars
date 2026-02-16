@@ -1,0 +1,50 @@
+h1 {
+    background: greenyellow;
+    text-align: center;
+    color: lightsalmon;
+    font-size: 40px;
+    margin: 20px;
+    padding: 50px;
+}
+iframe {
+    margin: 0 auto;
+    display: block;
+    justify-content: center;
+}
+p {
+    border-radius: 50px;
+    background: lightseagreen;
+    border: 10px solid black;
+    margin: 50px;
+    padding: 50px
+    
+}
+h2 {
+    background: greenyellow;
+    text-align: center;
+    color: lightsalmon;
+    font-size: 40px;
+    margin: 20px;
+    padding: 50px; 
+}
+video {
+    margin: 0 auto;
+    display: block;
+    justify-content: center;
+}
+h3 {
+    background: greenyellow;
+    text-align: center;
+    color: lightsalmon;
+    font-size: 40px;
+    margin: 20px;
+    padding: 50px;
+}
+div {
+    margin: 0 auto;
+    display: block;
+    justify-content: center;
+}
+body {
+    background: lightcoral;
+}
